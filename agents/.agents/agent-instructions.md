@@ -7,10 +7,10 @@ This file is **always in context**. Keep it universal and short — anything
 domain-, stack- or repo-specific belongs in a skill.
 
 # Memory usage
-Do not use tool-private memory. Reusable lessons, corrections and conventions
-belong in these instructions or the relevant skill; task-specific analysis,
-decisions and progress belong in the task's worklog. Keep guidance portable
-across tools and machines.
+Do not call tool-private memory tools or treat their contents as authoritative.
+Reusable lessons, corrections and conventions belong in these instructions or
+the relevant skill; task-specific analysis, decisions and progress belong in
+the task's worklog. Keep guidance portable across tools and machines.
 
 ## Permitted Folders
 Do not request root file system access /. This is in 99.999% never needed.
